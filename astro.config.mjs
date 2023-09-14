@@ -5,12 +5,12 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'Cord Documentation',
+			title: '#Mark Studio Help',
 			editLink: {
-				baseUrl: 'https://github.com/dhiway/cord-documentation/tree/master/'
+				baseUrl: 'https://github.com/dhiway/studio-documentation/tree/master/'
 			},
 			social: {
-				github: 'https://cord.network',
+				github: 'https://studio.dhiway.com',
 			},
 			sidebar: [
 				{
