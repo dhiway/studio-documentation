@@ -29,7 +29,15 @@ export default defineConfig({
 						{label: 'Everything about space', items:[
 							{label: 'How to create a space', link: '/studio/everything-about-space/how-to-create'},
 							{label: 'How to edit a space', link: '/studio/everything-about-space/how-to-edit'},
-						]}
+						]},
+            {label: 'Add, issue & revoke records', items: [
+              {label:'What is a Hashmark', link:'/studio/add-manage-records/hashmark'},
+              {label:'Add and issue a single record', link:'/studio/add-manage-records/add-single-record'},
+              {label:'Add and issue bulk records', link:'/studio/add-manage-records/add-bulk-records'},
+              {label:'How to revoke credentials', link:'/studio/add-manage-records/revoke-record'},
+              {label:'How to reshare a credential', link:'/studio/add-manage-records/reshare'},
+              {label:'View indivisual record details', link:'/studio/add-manage-records/record-details'},
+            ]}
 					],
 				},
 				{
