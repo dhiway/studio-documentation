@@ -1,5 +1,5 @@
 ---
-title: How to edit a space?
+title: How to edit a space
 ---
 * On the dashboard screen, hover the cursor over a particular space you want to edit.
 

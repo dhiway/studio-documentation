@@ -1,5 +1,5 @@
 ---
-title: How to add a single record and Anchor/Issue it on Blockchain?
+title: How to add a single record and Anchor/Issue it on Blockchain
 ---
 * After creating a space (refer: [How to create a space?](../02.Everything_about_space/01.How_to_create.md)),
 

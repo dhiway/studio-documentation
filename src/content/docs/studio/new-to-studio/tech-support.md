@@ -5,7 +5,7 @@ title: Technical Support and Feedback
 Email to us on support@dhiway.com
 :::
 
-### For Feedback:
+### For Feedback
 
 * Click on the right bottom chatbot icon
 

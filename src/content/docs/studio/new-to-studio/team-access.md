@@ -1,5 +1,5 @@
 ---
-title: How to give your team access to MARK Studio ?
+title: How to give your team access to MARK Studio 
 ---
 * On the right hand top corner click on **"Your profile"**.
 

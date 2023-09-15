@@ -1,5 +1,5 @@
 ---
-title: How to revoke credentials?
+title: How to revoke credentials
 ---
 ### What does Revoking a credential mean
 

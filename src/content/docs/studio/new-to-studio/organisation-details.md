@@ -1,7 +1,7 @@
 ---
-title: How to setup Organisational details ?
+title: How to setup Organisational details 
 ---
-* On the right hand top corner click on **"your profile"**.
+* On the right hand top corner click **"your profile"**.
 
 * From dropdown select **'Settings'**.
 
