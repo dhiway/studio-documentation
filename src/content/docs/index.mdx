@@ -2,27 +2,36 @@
 title: MARK Studio Documentation
 description: mark studio docs homepage
 template: splash
+lastUpdated: false
+editUrl: false
 hero:
-  tagline: With MARK Studio everyone can design and issue verifiable documents anchored on the blockchain.
-  image:
-    file: ../../assets/cord.svg
+  tagline: With MARK Studio everyone can design and issue verifiable documents anchored on the CORD blockchain.
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import HomeCard from "../../components/homecard.astro"
+import CordLogo from "../../assets/cord.svg"
 
-## Next steps
+<div class='home-section'>
+<section class='home-hero-section'>
+<div class='hero-text-section'>
+<h1>
+<span style='font-weight:800'>MARK</span> Studio<br/> Documentation
+</h1>
+<div class='tagline'>
+With MARK Studio everyone can design and issue verifiable documents anchored on the CORD blockchain.
+</div>
+</div>
 
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
-</CardGrid>
+<div class='home-card-container'>
+<HomeCard buttonText='New to MARK Studio' labelText='Create account, setup org profile & add users.' link='studio/overview' />
+<HomeCard buttonText='About Space' labelText='Create a space, choose design, edit or revoke space.' link='studio/everything-about-space/how-to-create' />
+<HomeCard buttonText='Issue, expiry, revoke' labelText='Learn how to add records, issue, revoke & share credentials.' link='studio/add-manage-records/hashmark/' />
+<HomeCard buttonText='Designer' labelText='Easy to use design tool helps you create custom certificate designs with variable fields.' link='studio/overview' />
+</div>
+</section>
+
+<section class='image-section'>
+<Image src={CordLogo} alt='Cord logo'/>
+</section>
+</div>

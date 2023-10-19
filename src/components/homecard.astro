@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import arrow from '../assets/arrow.svg'
+const {buttonText, labelText, link} = Astro.props
+---
+
+<div class="home-card">
+  <a href={link}  class='button-container' style='color:#40172f'>
+  <p class='card-button-text'>{buttonText}</p>
+  <Image style='margin-top:0' class='arrow-icon' src={arrow} alt='home card image'/>
+  </a>
+  <section class='card-label-text'>{labelText}</section>
+</div>
+
+<style>
+.home-card{
+  display:flex;
+  align-items: center;
+  gap: 1rem;
+}
+.button-container{
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  width: max-content;
+  background: #FFFFFF;
+  border-radius: 40px;
+  min-width: max-content;
+  padding: 14px 24px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.card-button-text{
+  font-size: clamp(.775rem, calc(0.05rem + 2vw), 1.25rem);
+}
+.card-label-text{
+  font-size: clamp(.775rem, calc(0.05rem + 2vw), 1.25rem);
+}
+.arrow-icon{
+  display: block;
+  width: clamp(15px, calc(10px + 2vw), 23px)
+}
+</style>

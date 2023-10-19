@@ -10,15 +10,12 @@ export default defineConfig({
         alt: `MARK Studio Docs`,
         replacesTitle: true,
         light: "./src/assets/logo.svg",
-        dark: "./src/assets/logo.svg",
+        dark: "./src/assets/logo-dark.svg",
       },
-      // customCss: ["./src/custom.css"],
+      customCss: ["./src/custom.css"],
       title: "#Mark Studio Docs",
       editLink: {
         baseUrl: "https://github.com/dhiway/studio-documentation/tree/master/",
-      },
-      social: {
-        github: "https://studio.dhiway.com",
       },
       sidebar: [
         {
@@ -104,10 +101,10 @@ export default defineConfig({
             },
           ],
         },
-        {
-          label: "Designer",
-          items: [{ label: "Designer overview", link: "/designer/overfiew" }],
-        },
+        // {
+        //   label: "Designer",
+        //   items: [{ label: "Designer overview", link: "/designer/overfiew" }],
+        // },
       ],
       lastUpdated: true,
     }),
