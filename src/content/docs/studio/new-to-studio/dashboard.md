@@ -4,7 +4,7 @@ title: Dashboard Screen
 ### Statistics:
 
 ```
-Space        : Total number of Spaces available for your organization.
+Space        : Total number of Spaces in your organization.
 Recipients   : Number of unique recipients who have been issued credentials.
 Issued       : Total number of credentials issued.
 Draft        : Number of credentials yet to be issued.
