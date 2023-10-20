@@ -10,7 +10,7 @@ title: How to edit a space
 ![Dashboard](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-13-edit-space.png)
 
 
-* Change the **"Space Name"** and **"Description"** as needed and click **"Save Changes"** button.
+* Change the **"Space Name"** and **"Description"** as needed and click **"Update Space"** button.
 
 ![Save](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-14-edit-update-space.png)
 
