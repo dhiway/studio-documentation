@@ -30,7 +30,7 @@ For example, any other fields or columns added to the file gets ignored.
 ![Upload](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/highlighted-24-bulk-upload.png)
 
 
-* After uploading the document you can preview all uploaded records for any errors.
+* After uploading the document, click **preview records** to preview all uploaded records for any errors.
 
 * You can **edit** or **delete** records.
 
@@ -41,7 +41,7 @@ For example, any other fields or columns added to the file gets ignored.
 
 ### Issue records
 
-* Select **all records** and click **"Issue credentials"** to issue in bulk.
+* To issue records in bulk, select the records you want to issue and click **"Issue Credentials"**.
 
 ![Issue Bulk](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/highlighted-26-issue-multiple.png)
 
