@@ -30,7 +30,7 @@ For example, any other fields or columns added to the file gets ignored.
 ![Upload](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/highlighted-24-bulk-upload.png)
 
 
-* After uploading the document, click **preview records** to preview all uploaded records for any errors.
+* After uploading the document, click **"Preview Records"** to preview all uploaded records for any errors.
 
 * You can **edit** or **delete** records.
 
