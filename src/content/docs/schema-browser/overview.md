@@ -11,7 +11,7 @@ The Schema Browser in our **\#MARK Studio** is a powerful tool for managing sche
 
 ## Dashboard
 
-!['Dashboard Image'](./src/assets/schema-images/schema-dashboard.webp)
+!['Dashboard Image'](../../../assets/schema-images/schema-dashboard.webp)
 
 - On the **Dashboard** page, users can view their existing schema cards.
 - Each schema card includes:
