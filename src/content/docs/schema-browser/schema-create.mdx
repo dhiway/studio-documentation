@@ -1,0 +1,43 @@
+---
+title: Schema creation
+description: How to Create Schemas and Templates
+keywords: schema, template, schema creation, template creation, Astro Starlight
+sidebar:
+  order: 1
+  label: Schema creation
+---
+
+import { Image } from "astro:assets";
+import schemaDetails from "./src/assets/schema-images/schema-create-d.webp";
+import schemaFields from "./src/assets/schema-images/schema-create-f.webp";
+
+## Overview
+
+Clicking the "Create Schema & Template" card, directs you to the Schema Create page. Here, you can configure your schema, its details and fields.
+
+<div style="display: flex; flex-direction: row;">
+  <Image src={schemaDetails} alt="schema details" style="width: 50%;" />
+  <Image src={schemaFields} alt="schema fields" style="width: 50%;" />
+</div>
+
+### Details tab
+
+In the "Details" tab, you can set the following parameters:
+
+- Schema Name: Give a name for your schema.
+- Schema Description: Enter a description for your schema.
+- Version: You can update the version if needed. By default, set to 1.0.
+
+### Fields tab
+
+On the "Fields" tab, you can add fields to your schema. For each field, you'll give the following information:
+
+- Field Name: Name of the field.
+- Description: Description of the field.
+- Sample: A sample value for the field.
+- Type: Select the field type from the dropdown (number, text, URL, email, file, date).
+- Required: Click for required fields.
+
+:::note
+A minimum of one field is necessary to create a schema.
+:::

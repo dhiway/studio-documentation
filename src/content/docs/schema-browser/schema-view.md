@@ -49,4 +49,4 @@ The right section of the Schema View screen has the "Templates" section:
 - Users can create a new template by clicking the first "Add" button.
 - They can also view templates they have created or access templates available from other organizations.
 
-For a more detailed workflow, refer the following page for step-by-step instructions for the Template Cards.
+For a more detailed workflow, refer the following page for step-by-step instructions for the [Template Cards](/schema-browser/templates-screen).

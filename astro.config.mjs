@@ -20,6 +20,7 @@ export default defineConfig({
       sidebar: [
         {
           label: "#Mark Studio",
+          collapsed: true,
           items: [
             // Each item here is one entry in the navigation menu.
             { label: "Studio overview", link: "/studio/overview/" },
@@ -103,12 +104,13 @@ export default defineConfig({
         },
         {
           label: "Schema Browser",
-          autogenerate: { directory: "schema" },
+          autogenerate: { directory: "schema-browser" },
+          collapsed: true,
         },
-        {
-          label: "Designer",
-          autogenerate: { directory: "designer" },
-        },
+        // {
+        //   label: "Designer",
+        //   autogenerate: { directory: "designer" },
+        // },
       ],
       lastUpdated: true,
     }),
