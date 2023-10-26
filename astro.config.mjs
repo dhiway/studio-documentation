@@ -101,10 +101,14 @@ export default defineConfig({
             },
           ],
         },
-        // {
-        //   label: "Designer",
-        //   items: [{ label: "Designer overview", link: "/designer/overfiew" }],
-        // },
+        {
+          label: "Schema Browser",
+          autogenerate: { directory: "schema" },
+        },
+        {
+          label: "Designer",
+          autogenerate: { directory: "designer" },
+        },
       ],
       lastUpdated: true,
     }),
