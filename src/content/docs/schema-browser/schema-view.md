@@ -9,7 +9,7 @@ sidebar:
 
 When a user clicks on a **schema card**, they are directed to the Schema View screen, which has two sections.
 
-![Schema view page](./src/assets/schema-images/schema-view.webp)
+![Schema view page](../../../assets/schema-images/schema-view.webp)
 
 ## Header
 

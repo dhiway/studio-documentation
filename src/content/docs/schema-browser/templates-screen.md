@@ -11,7 +11,7 @@ sidebar:
 
 Welcome to the Templates Screen in Schema View. This page provides a concise overview of its features, helping you navigate efficiently.
 
-![Templates Screen](./src/assets/schema-images/template-screen.webp)
+![Templates Screen](../../../assets/schema-images/template-screen.webp)
 
 **Interactive Elements:**
 
@@ -24,7 +24,7 @@ Welcome to the Templates Screen in Schema View. This page provides a concise ove
 **Four Filters:**
 
 1. **All Filter**: Displays active and draft templates.
-2. **Active Filter**: Shows only active templates.
+2. **Active Filter**: Shows active templates.
 3. **Draft Filter**: Manages templates in draft state.
 4. **Archive Filter**: Holds archived templates.
 
