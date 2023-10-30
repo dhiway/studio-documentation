@@ -1,0 +1,132 @@
+---
+title: Elements Property Editor
+description: Overview of the Elements Property Editor in Designer
+keywords: Elements Property Editor, Designer, Textbox, Date-Time, Images, SVG, Hashmark
+sidebar:
+  order: 2
+  label: Elements Property Editor
+---
+
+import { Image } from "astro:assets";
+import dateProps from "../../../assets/designer-images/date-properties.webp";
+import textProps from "../../../assets/designer-images/text-properties.webp";
+import pngProps from "../../../assets/designer-images/png-properties.webp";
+import svgProps from "../../../assets/designer-images/svg-properties.webp";
+import hashProps from "../../../assets/designer-images/hashmark-properties.webp";
+
+## Introduction
+
+The Elements Property Editor is a versatile tool within Designer that allows users to customize and manage various elements in their template designs. These elements include textboxes, date-time variables, images (both PNG/JPEG and SVG), and hashmarks. Here, we'll explore the capabilities of this editor for each element type.
+
+<div style="display: flex; flex-direction: row; gap:1rem; justify-content: space-evenly">
+  <div style="text-align:center">
+  <Image src={textProps} alt="text property screen" style="width:auto; max-height: 600px" />
+  <p>TextBox Properties</p>
+  </div>
+  <div style="margin-top: 0;text-align:center">
+  <Image src={dateProps} alt="date property screen" style="width:auto; max-height: 600px; " />
+  <p>Date-Time Properties</p>
+  </div>
+</div>
+
+## Textbox Properties: View and Edit
+
+Textboxes are a fundamental component of any design. The Properties Editor offers extensive options for customizing text appearance and behavior:
+
+1. **Font Selection Dropdown**: Users can choose from a variety of fonts, ensuring that text matches the desired style and branding.
+
+2. **Font Size Dropdown and Increase/Decrease Control**: Font size can be easily adjusted, either by selecting predefined sizes or by dynamically increasing or decreasing it.
+
+3. **Alignment Control**: This feature allows users to position text within the textbox (left, center, right) for better layout control.
+
+4. **Bold/Italic/Underline Control**: Users can apply formatting styles like bold, italic, and underline to text as needed.
+
+5. **Character Spacing Control**: This feature adjusts the spacing between individual characters in the text, enhancing the design's aesthetic.
+
+6. **Line Height Control**: Vertical spacing between lines of text can be customized, ensuring optimal readability and design.
+
+7. **Opacity Control**: Text opacity can be managed, allowing for transparency effects or blending with the template.
+
+8. **Color Control**: Users can select specific colors for text, matching the design's color scheme.
+
+In addition to these basic features, two distinct options for controlling textbox behavior are available:
+
+- **Scalable Textbox**: This option automatically adjusts the textbox width to fit the content, allowing for easy resizing of text.
+- **Fixed Width Textbox**: This type maintains a consistent width, accommodating text without scaling based on input. Corner controls can be used for resizing.
+
+## Date-Time Variables: Formatting and Customization
+
+Incorporating date-time variables into your designs offers additional functionality. The Properties Editor provides these options:
+
+1. **Predefined Format Selection**: Users can quickly choose from a list of predefined date and time formats for efficient formatting.
+
+2. **Custom Day.js Format**: For more specific formatting needs, users can create custom formats following the Day.js library standards, tailoring date and time displays to specific requirements.
+
+For reference and guidance on custom formatting patterns, you can explore the [Day.js documentation](https://day.js.org/docs/en/display/format).
+
+---
+
+<div style="display: flex; flex-direction: row; gap:1rem; justify-content: space-evenly">
+  <div style="text-align:center">
+  <Image src={pngProps} alt="text property screen" style="width:auto; max-height: 600px" />
+  <p>Png Properties</p>
+  </div>
+  <div style="margin-top: 0;text-align:center">
+  <Image src={svgProps} alt="date property screen" style="width:auto; max-height: 600px; " />
+  <p>Svg Properties</p>
+  </div>
+</div>
+
+
+## PNG and JPEG Images: Customization and Transformation
+
+Adding PNG and JPEG images to your templates offers various customization possibilities:
+
+1. **Opacity Control**: Users can manage image opacity, facilitating transparency or seamless integration with the template.
+
+2. **Flip Image**: Images can be flipped horizontally or vertically, offering flexible image orientation.
+
+3. **Width and Height Adjustment**: Images can be resized with a fixed aspect ratio or unlocked aspect ratio, allowing for proportional scaling or distortion as needed.
+
+## SVG Images: Customization and Color Control
+
+SVG (Scalable Vector Graphics) images provide extensive customization options:
+
+1. **Fill Color**: Users can change the fill color of SVG shapes, ensuring a wide range of color variations for design coherence.
+
+2. **Border Color**: The border color of SVG images can be modified, providing additional control over visual presentation.
+
+Please note that users also have the option to adjust the size of SVG borders, although this is currently not recommended due to potential design issues.
+
+## Adding Image Elements to the Template
+
+The process of adding image elements to your template is streamlined:
+
+1. **Drag and Drop Functionality**: Users can effortlessly drag and drop images from various sources, including their computers, into the template, simplifying integration.
+
+2. **Uploading Images**: Images can be uploaded and categorized for easy retrieval.
+
+3. **Accessing Recently Used Images**: The "Recently Used" section in the side panel offers quick access to images used in previous designs, saving time and ensuring design consistency.
+
+---
+
+<div style="display: flex; flex-direction: row; gap:1rem; justify-content: space-evenly">
+  <div style="text-align:center">
+  <Image src={hashProps} alt="text property screen" style="width:auto; max-height: 600px" />
+  <p>Hashmark Properties</p>
+  </div>
+</div>
+
+
+## Hashmark: Enhancing Verifiable Record Properties
+
+The Hashmark side panel presents a cleaner user interface for displaying hashmark designs, action buttons: **Customise this pattern** and **Create new pattern**, and property details. These enhancement makes it easier for users to manage and work with hashmarks, ultimately enhancing verifiable record properties.
+
+### Customise Pattern
+
+Designs containing custom hashmark not owned by your organisation are customizable and added to your list if you have not reached the limit.
+clicking on customise button or edit button by hovering over a design in **Recently used #MARK tab** opens the **Customise #MARK** tab where you can make the changes and save the updated design
+
+:::note
+#MARKs owned by your organisation stay editable even after you reach the limit
+:::
