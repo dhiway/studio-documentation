@@ -107,10 +107,10 @@ export default defineConfig({
           autogenerate: { directory: "schema-browser" },
           collapsed: true,
         },
-        // {
-        //   label: "Designer",
-        //   autogenerate: { directory: "designer" },
-        // },
+        {
+          label: "Designer",
+          autogenerate: { directory: "designer" },
+        },
       ],
       lastUpdated: true,
     }),
