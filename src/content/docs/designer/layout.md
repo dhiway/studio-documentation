@@ -45,7 +45,7 @@ The toolbar includes buttons to enhance template design:
 
 ### Elements Property Editor
 
-This dynamic section allows users to customize element properties, add images, logos, signatures, and shapes to the template.
+This dynamic section allows users to customize element properties, add images, logos, signatures, and shapes to the template. [Explore Now](/designer/element-sidebar/)
 
 ## Design Section
 
