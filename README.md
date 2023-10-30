@@ -1,17 +1,85 @@
-# Starlight Starter Kit: Basics
+# Documentation Guidelines
+
+>This documentation is using is astro-starlight as it's base. To get a deep understanding checkout 
+[starlight docs](https://starlight.astro.build)
+
+# Documentation Edit and Contribution Guidelines
+
+These guidelines will help you contribute to the docs efficiently while matching the style and grammar expecations of Dhiway. 
+
+## Formating The Markdown 
+
+Starlight/Astro uses some formatting structure which helps structure the markdown and page better, Without which your files can not be loaded. 
+
+### Head Section
+
+Every markdown or mdx page must include a head section ___just like `<head>` tag in html___.
+title is required. sidebar's order and label are required for auto generated sidebars.
+```md
+
+--- 
+title: title/heading for the page
+description: small description for the page (helps in seo and search)
+keywords: descriptive keywords which helps in search
+editUrl: set false to disable, or provide alternative url
+lastUpdated: set false to disable
+template: splash for no sidebar view, docs or none for document
+pagefind: false if not required in search
+sidebar: 
+    order: no. which decides the order for auto-generated content
+    label: the label for page in sidebar (if title is too long)
+    badge: makes the page standout. it is a callout which is shown beside the label
+    badge:
+        text: badge text 
+        variant: note | tip | caution | danger | success | default
+    hidden: to sidebar for the specific page
+---
 
 ```
-npm create astro@latest -- --template starlight
+
+### Content Section
+
+Here user can put the markdown format content for the documentation. 
+
+#### Aside or callouts
+
+starlight provides some default stylings to provide callouts (___\<aside> tag___ ) for **`note`**, **`tip`**, **`caution`**, **`danger`**.
+
+```md
+
+:::note
+note text 
+:::
+
+if you want to have a custom heading 
+
+:::note[custom heading]
+note text
+:::
+
+the above note can be replaced with `tip`, `caution` or `danger` as needed.
+
 ```
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/starlight/tree/main/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/starlight/tree/main/examples/basics)
+#### Images 
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+```md
 
-## 🚀 Project Structure
+images can be inserted in md file by 
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+![alternative text](relative path of the image)
+
+```
+* Images should only be stored in assets folder. 
+* Only relative path is accepted hence navigate to the assets folder using `../../assets/image.extention`.
+* the assets path may vary according to the folder structure. make sure it points to the folder.
+* try converting png and jpeg to webp before adding them to docs for faster load. 
+
+## Managing Repository
+
+### Project Structure
+
+Inside of Repo, you'll see the following folders and files:
 
 ```
 .
@@ -29,11 +97,11 @@ Inside of your Astro + Starlight project, you'll see the following folders and f
 
 Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+Images should be added to `src/assets/` and embedded in Markdown with a relative link.
 
-Static assets, like favicons, can be placed in the `public/` directory.
+Static assets, like favicons, should be placed in the `public/` directory.
 
-## 🧞 Commands
+### 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:
 
@@ -46,6 +114,7 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
-## 👀 Want to learn more?
+## Raise A Pull Request
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+After following the above guidelines and successfully running `npm run preview` raise a pull request to merge your changes. 
+for edits in text, you don't need to run the check and can raise the pr right away.
