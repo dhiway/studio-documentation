@@ -21,6 +21,7 @@ The Schema Browser in our **\#MARK Studio** is a powerful tool for managing sche
   - Number of templates created in the schema
   - Thumbnails of the two most recent templates.
 - The first card, labeled 'Create Schema & Template,' allows users to create a custom schema and attach new templates to it.
+- The schema search can be performed using the input box, which is there in the top left corner, you can search the schema by typing the name of the schema.
 
 ## Schema create
 
