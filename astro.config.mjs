@@ -1,6 +1,8 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
+import tailwind from "@astrojs/tailwind";
+
 // https://astro.build/config
 export default defineConfig({
   integrations: [
@@ -23,7 +25,10 @@ export default defineConfig({
           collapsed: true,
           items: [
             // Each item here is one entry in the navigation menu.
-            { label: "Studio overview", link: "/studio/overview/" },
+            {
+              label: "Studio overview",
+              link: "/studio/overview/",
+            },
             {
               label: "New to studio",
               items: [
@@ -35,7 +40,10 @@ export default defineConfig({
                   label: "How to login",
                   link: "/studio/new-to-studio/how-to-login",
                 },
-                { label: "Dashboard", link: "/studio/new-to-studio/dashboard" },
+                {
+                  label: "Dashboard",
+                  link: "/studio/new-to-studio/dashboard",
+                },
                 {
                   label: "Setting up organisational details",
                   link: "/studio/new-to-studio/organisation-details",
@@ -104,15 +112,20 @@ export default defineConfig({
         },
         {
           label: "Schema Browser",
-          autogenerate: { directory: "schema-browser" },
+          autogenerate: {
+            directory: "schema-browser",
+          },
           collapsed: true,
         },
         {
           label: "Designer",
-          autogenerate: { directory: "designer" },
+          autogenerate: {
+            directory: "designer",
+          },
         },
       ],
       lastUpdated: true,
     }),
+    tailwind(),
   ],
 });

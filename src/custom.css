@@ -34,30 +34,28 @@
   --custom-card-border-color: #40172f;
 }
 
-html:not([data-has-sidebar]) {
-  .page {
-    background: transparent
-      linear-gradient(164deg, #ffffff00 0%, #40172faf 72%, #40172f 100%) 0% 0%
-      no-repeat padding-box;
-  }
-  .header {
-    background: linear-gradient(84deg, #18181d 0%, #1e191f 72%, #211922 100%) 0%
-      0% no-repeat padding-box;
-    border-bottom: transparent;
-  }
+html:not([data-has-sidebar]) .page {
+  background: transparent
+    linear-gradient(164deg, #ffffff00 0%, #40172faf 72%, #40172f 100%) 0% 0%
+    no-repeat padding-box;
 }
 
-html[data-theme="light"]:not([data-has-sidebar]) {
-  .page {
-    background: transparent
-      linear-gradient(164deg, #ffffff00 0%, #fdd080af 72%, #ffcf7b 100%) 0% 0%
-      no-repeat padding-box;
-  }
-  .header {
-    background: linear-gradient(84deg, #fffefc 0%, #fef8eb 72%, #fff5e3 100%) 0%
-      0% no-repeat padding-box;
-    border-bottom: transparent;
-  }
+html:not([data-has-sidebar]) .header {
+  background: linear-gradient(84deg, #18181d 0%, #1e191f 72%, #211922 100%) 0%
+    0% no-repeat padding-box;
+  border-bottom: transparent;
+}
+
+html[data-theme="light"]:not([data-has-sidebar]) .page {
+  background: transparent
+    linear-gradient(164deg, #ffffff00 0%, #fdd080af 72%, #ffcf7b 100%) 0% 0%
+    no-repeat padding-box;
+}
+
+html[data-theme="light"]:not([data-has-sidebar]) .header {
+  background: linear-gradient(84deg, #fffefc 0%, #fef8eb 72%, #fff5e3 100%) 0%
+    0% no-repeat padding-box;
+  border-bottom: transparent;
 }
 
 .hero {
@@ -82,10 +80,11 @@ html[data-theme="light"]:not([data-has-sidebar]) {
   justify-content: center;
   align-items: center;
   width: 40%;
-  img {
-    width: 100%;
-    height: 100%;
-  }
+}
+
+.image-section img {
+  width: 100%;
+  height: 100%;
 }
 
 @media screen and (max-width: 900px) {
