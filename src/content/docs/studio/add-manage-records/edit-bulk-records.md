@@ -4,6 +4,8 @@ title: How to edit bulk records?
 
 The process of editing bulk records plays a vital role in modifying records within a space, exclusively available for records in the draft stage. The following steps guide you through this process:
 
+![Bulk Records Edit](../../../../assets/studio-images/bulk-record-edit.webp)
+
 ## Procedure:
 
 1. Begin by hovering your cursor over the three dots situated on the right-hand side of the space view.
