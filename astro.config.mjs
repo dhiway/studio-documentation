@@ -87,6 +87,10 @@ export default defineConfig({
                   link: "/studio/add-manage-records/add-bulk-records",
                 },
                 {
+                  label: "Edit bulk records",
+                  link: "/studio/add-manage-records/edit-bulk-records",
+                },
+                {
                   label: "How to revoke credentials",
                   link: "/studio/add-manage-records/revoke-record",
                 },
