@@ -4,7 +4,7 @@ title: How to add and issue records in bulk?
 
 ### Upload records
 
-- After creating a space (refer: [How to create a space?](../02.Everything_about_space/01.How_to_create.md)),
+- After creating a space.
 
 - Click **"Upload many"** at the center of the screen,
 
