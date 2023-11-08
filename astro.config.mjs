@@ -99,7 +99,7 @@ export default defineConfig({
                   link: "/studio/add-manage-records/reshare",
                 },
                 {
-                  label: "View indivisual record details",
+                  label: "View individual record details",
                   link: "/studio/add-manage-records/record-details",
                 },
               ],
