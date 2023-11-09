@@ -1,5 +1,5 @@
 ---
-title: Welcome to MARK Studio Documentation
+title:  MARK Studio Documentation
 description: These docs provide the user with a walkthrough of MARK Studio
 ---
 
