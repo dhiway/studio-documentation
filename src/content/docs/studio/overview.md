@@ -1,6 +1,6 @@
 ---
 title: Welcome to MARK Studio Docs
-description: These docs provides the user with a walkthrough of MARK Studio
+description: These docs provide the user with a walkthrough of MARK Studio
 ---
 
 # MARK Studio
@@ -15,7 +15,7 @@ Spaces in MARK Studio allow users to create distinct event spaces where records 
 
 ## [Hashmark](/studio/add-manage-records/hashmark/)
 
-HASHMARK represents an unique and persistent digital identifier on internet, which can resolves to a verifiable credential. An entity can check this digitally verifiable credential for its data consistency based on the signatures and hashes. These hash and signatures gets anchored into the blockchain, called CORD.
+HASHMARK represents a unique and persistent digital identifier on the internet, which can resolve to a verifiable credential. An entity can check this digitally verifiable credential for its data consistency based on the signatures and hashes. These hash and signatures get anchored into the blockchain, called CORD.
 
 ## [Schema Browser](/schema-browser/overview/)
 The Schema Browser gives users the ability to create, customise and manage schemas based on their usecase. Schema browser also empowers users by giving them access to templates designed by Dhiway and giving ability to create and attach templates to the schema.  
