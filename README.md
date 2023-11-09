@@ -1,11 +1,11 @@
 # Documentation Guidelines
 
->This documentation is using is astro-starlight as it's base. To get a deep understanding checkout 
+>This documentation is using is astro-starlight as its base. To get a deep understanding, checkout 
 [starlight docs](https://starlight.astro.build)
 
 # Documentation Edit and Contribution Guidelines
 
-These guidelines will help you contribute to the docs efficiently while matching the style and grammar expecations of Dhiway. 
+These guidelines will help you contribute to the docs efficiently while matching the style and grammar expectations of Dhiway. 
 
 ## Formating The Markdown 
 
