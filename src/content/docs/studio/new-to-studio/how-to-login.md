@@ -14,6 +14,6 @@ Enter the email address you used to create the account with and click **"Login w
 
 You will receive a magic link to your registered email address.
 
-Click "Login to #MARK Studio" button or the link to access #MARK Studio dashboard screen.
+Click "Login to MARKStudio" button or the link to access MARKStudio dashboard screen.
 
 ![Login email](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/login/2-new.png)

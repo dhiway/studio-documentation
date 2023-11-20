@@ -7,7 +7,7 @@ sidebar:
   label: Schema browser overview
 ---
 
-The Schema Browser in our **\#MARK Studio** is a powerful tool for managing schemas and templates. It consists of three main pages:
+The Schema Browser in our **MARKStudio** is a powerful tool for managing schemas and templates. It consists of three main pages:
 
 ## Dashboard
 

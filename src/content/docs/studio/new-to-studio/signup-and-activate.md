@@ -1,6 +1,6 @@
 ---
 title: How to signup and activate your account
-description: These docs provides user with a walkthrough of Mark studio
+description: These docs provides user with a walkthrough of MARK Studio
 ---
 :::tip[Get started]
 Register at [https://studio.dhiway.com/auth/register](https://studio.dhiway.com/auth/register)
@@ -14,7 +14,7 @@ You will receive a unique link on the email address you provided. If you do not 
 
 Click **"Activate Account"** button to activate your account.
 
-After activating your account, you will be directed to #MARK Studio dashboard screen.
+After activating your account, you will be directed to MARKStudio dashboard screen.
 
 
 ![Activation](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/signup/highlighted-2-email-signup.png)

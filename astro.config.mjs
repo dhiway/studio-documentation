@@ -13,13 +13,13 @@ export default defineConfig({
         dark: "./src/assets/logo-dark.svg",
       },
       customCss: ["./src/custom.css"],
-      title: "#Mark Studio Docs",
+      title: "MARK Studio Docs",
       editLink: {
         baseUrl: "https://github.com/dhiway/studio-documentation/tree/master/",
       },
       sidebar: [
         {
-          label: "#Mark Studio",
+          label: "MARK Studio",
           collapsed: true,
           items: [
             // Each item here is one entry in the navigation menu.
