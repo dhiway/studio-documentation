@@ -1,5 +1,5 @@
 ---
-title: How to setup Organisational details 
+title: How to setup Organisational Details 
 ---
 * On the right hand top corner click **"your profile"**.
 

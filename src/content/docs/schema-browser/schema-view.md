@@ -4,7 +4,7 @@ description: Documentation for the Schema View in our Application
 keywords: schema view, schema card, schema details, templates, schema organization
 sidebar:
   order: 2
-  label: Schema view
+  label: Schema View
 ---
 
 When a user clicks on a **schema card**, they are directed to the Schema View screen, which has two sections.

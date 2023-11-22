@@ -16,3 +16,5 @@ Verifications: Number of verifications done for credentials.
 All your spaces are listed here.
 
 You can filter the space list based on Active or Archived spaces. 
+
+Click on the Designer button and, you will be able to create and see the schemas available.

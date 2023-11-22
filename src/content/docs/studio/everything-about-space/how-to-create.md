@@ -1,5 +1,5 @@
 ---
-title: How to create a Space
+title: How to Create a Space
 ---
 * On the dashboard click **"Create Space"** card.
 

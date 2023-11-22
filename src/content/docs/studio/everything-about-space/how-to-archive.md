@@ -1,5 +1,5 @@
 ---
-title: How to archive a Space
+title: How to Archive a Space
 ---
 :::caution[WARNING]
 

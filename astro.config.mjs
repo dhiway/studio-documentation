@@ -23,83 +23,83 @@ export default defineConfig({
           collapsed: true,
           items: [
             // Each item here is one entry in the navigation menu.
-            { label: "Studio overview", link: "/studio/overview/" },
+            { label: "MARK Studio Overview", link: "/studio/overview/" },
             {
-              label: "New to studio",
+              label: "New to MARK Studio",
               items: [
                 {
-                  label: "Signup and activate",
+                  label: "Signup and Activate",
                   link: "/studio/new-to-studio/signup-and-activate",
                 },
                 {
-                  label: "How to login",
+                  label: "How to Login",
                   link: "/studio/new-to-studio/how-to-login",
                 },
                 { label: "Dashboard", link: "/studio/new-to-studio/dashboard" },
                 {
-                  label: "Setting up organisational details",
+                  label: "Setting up Organisational Details",
                   link: "/studio/new-to-studio/organisation-details",
                 },
                 {
-                  label: "Grant team access",
+                  label: "Grant Team Access",
                   link: "/studio/new-to-studio/team-access",
                 },
                 {
-                  label: "Get tech support",
+                  label: "Get Tech Support",
                   link: "/studio/new-to-studio/tech-support",
                 },
               ],
             },
             {
-              label: "Everything about space",
+              label: "Everything About Space",
               items: [
                 {
-                  label: "How to create a space",
+                  label: "How to Create a Space",
                   link: "/studio/everything-about-space/how-to-create",
                 },
                 {
-                  label: "How to edit a space",
+                  label: "How to Edit a Space",
                   link: "/studio/everything-about-space/how-to-edit",
                 },
                 {
-                  label: "How to archive a space",
+                  label: "How to Archive a Space",
                   link: "/studio/everything-about-space/how-to-archive",
                 },
                 {
-                  label: "Space actions",
+                  label: "Space Actions",
                   link: "/studio/everything-about-space/space-actions",
                 },
               ],
             },
             {
-              label: "Add, issue & revoke records",
+              label: "Add, Issue & Revoke Records",
               items: [
                 {
-                  label: "What is a Hashmark",
+                  label: "What is a #MARK",
                   link: "/studio/add-manage-records/hashmark",
                 },
                 {
-                  label: "Add and issue a single record",
+                  label: "Add and Issue a Single Record",
                   link: "/studio/add-manage-records/add-single-record",
                 },
                 {
-                  label: "Add and issue bulk records",
+                  label: "Add and Issue Bulk Records",
                   link: "/studio/add-manage-records/add-bulk-records",
                 },
                 {
-                  label: "Edit bulk records",
+                  label: "Edit Bulk Records",
                   link: "/studio/add-manage-records/edit-bulk-records",
                 },
                 {
-                  label: "How to revoke credentials",
+                  label: "How to Revoke Credentials",
                   link: "/studio/add-manage-records/revoke-record",
                 },
                 {
-                  label: "How to reshare a credential",
+                  label: "How to Reshare a Credential",
                   link: "/studio/add-manage-records/reshare",
                 },
                 {
-                  label: "View individual record details",
+                  label: "View Individual Record Details",
                   link: "/studio/add-manage-records/record-details",
                 },
               ],
