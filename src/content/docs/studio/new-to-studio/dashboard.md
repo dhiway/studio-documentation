@@ -5,7 +5,6 @@ title: Dashboard Screen
 
 ```
 Space        : Total number of Spaces in your organization.
-Recipients   : Number of unique recipients who have been issued credentials.
 Issued       : Total number of credentials issued.
 Draft        : Number of credentials yet to be issued.
 Revoked      : Number of credentials revoked.
