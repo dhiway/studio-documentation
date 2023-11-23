@@ -10,7 +10,7 @@ title: How to add and issue records in bulk?
 
 - or hover over **"Add Record"** on top left side, and select **"Bulk Record"**.
 
-![Add many](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/highlighted-23-add-bulk-record.png)
+![Add many](../../../../assets/studio-images/bulkadd.webp)
 
 - Download the sample file and update the document with recipients and credential details.
 

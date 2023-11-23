@@ -8,24 +8,24 @@ title: Space Actions
 ![Space](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-17-activity-dropdown.png)
 
 
-### Activity log
+### Activity Log
 
 This shows all the activities in the selected space.
 
 You can select the activities based on the time and also download the logs.
 
 
-### Issue records
+### Issue all credentials
 
 If your space has more records than a single page can showcase, and you want to anchor them all together on the block-chain, use this option.
 
 
-### Summary download
+### Summary Download
 
 Download the CSV (Spreadsheet, Excel) file of all the record details belonging to the space.
 
 
-### Bulk download
+### Bulk Download
 
 You can download all the active records inside the space in different formats. Once you select a format, you will receive the link to the  file in your registered email.
 
@@ -43,13 +43,13 @@ Different download options  available for the  records:
   * **ZIP JPEG**
  
 
-### Bulk hashmark download
+### Bulk #MARK Download
 
-If you want to download the hashmarks of all the records, you can use this option. You have the choice to download the #Marks in **PNG** or **SVG** format.
+If you want to download the #MARKS of all the records, you can use this option. You have the choice to download the #MARKS in **PNG** or **SVG** format.
 
-After making your selection, a link to the .zip file containing the hashmarks in the chosen format gets sent to your registered email.
+After making your selection, a link to the .zip file containing the #MARKS in the chosen format gets sent to your registered email.
 
-### Refresh presentation
+### Refresh Presentation
 
 The Refresh Presentation updates or reloads the records. 
 
@@ -60,7 +60,7 @@ The Refresh Presentation updates or reloads the records.
 :::
 ![Space](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/upload-multiple-attach.png)
 
-### Upload multiple images
+### Upload Multiple Images
 
 This option will be visible only for schemas with image field. By selecting this option you can upload images for all the records in the space.
 

@@ -1,10 +1,10 @@
 ---
-title: Template screen in schema view
+title: Template Screen in Schema View
 description: Overview of the Templates Screen in Schema View
 keywords: schema view, templates screen, UI elements, template management
 sidebar:
   order: 3
-  label: Template screens
+  label: Template Screens
 ---
 
 ## Introduction

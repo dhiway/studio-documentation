@@ -1,10 +1,10 @@
 ---
-title: Schema browser overview
+title: Schema Browser Overview
 description: Documentation for the Schema Browser in our Application
 keywords: schema, template, schema browser, templates, dashboard, schema create, schema details
 sidebar:
   order: 0
-  label: Schema browser overview
+  label: Schema Browser Overview
 ---
 
 The Schema Browser in our **MARKStudio** is a powerful tool for managing schemas and templates. It consists of three main pages:
@@ -23,7 +23,7 @@ The Schema Browser in our **MARKStudio** is a powerful tool for managing schemas
 - The first card, labeled 'Create Schema & Template,' allows users to create a custom schema and attach new templates to it.
 - The schema search can be performed using the input box, which is there in the top left corner, you can search the schema by typing the name of the schema.
 
-## Schema create
+## Schema Create
 
 - In the **Schema Create** section, users can create new schemas.
 - Users give details for the schema, including:
@@ -31,7 +31,7 @@ The Schema Browser in our **MARKStudio** is a powerful tool for managing schemas
   - Description
 - Users can also add fields to the schema during creation.
 
-## Schema details
+## Schema Details
 
 - The **Schema Details** page provides in-depth information about a specific schema.
 - It displays:

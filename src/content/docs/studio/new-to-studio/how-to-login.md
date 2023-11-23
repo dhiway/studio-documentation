@@ -1,5 +1,5 @@
 ---
-title: How to login
+title: How to Login
 ---
 
 :::tip[Login]

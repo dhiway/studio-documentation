@@ -1,5 +1,5 @@
 ---
-title: How to edit a space
+title: How to Edit a Space
 ---
 * On the dashboard screen, hover the cursor over a particular space you want to edit.
 
@@ -7,12 +7,12 @@ title: How to edit a space
 
 * Click **"Edit Space Details"**
 
-![Dashboard](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-13-edit-space.png)
+![Dashboard](../../../../assets/studio-images/edit-space-details.webp)
 
 
 * Change the **"Space Name"** and **"Description"** as needed and click **"Update Space"** button.
 
-![Save](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-14-edit-update-space.png)
+![Save](../../../../assets/studio-images/edit-space-details2.webp)
 
 
 :::caution

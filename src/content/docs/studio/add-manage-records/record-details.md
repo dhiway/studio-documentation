@@ -10,7 +10,7 @@ One can view these details in 'Details' tab.
 ![Details](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/details/highlighted-30-record-details.png)
 
 
-### Credential view
+### View Credential
 
 You can check how the credential looks in this tab. Displaying the template you have chosen while creating the space.
 
@@ -18,7 +18,7 @@ You can check how the credential looks in this tab. Displaying the template you 
 ![View](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/details/highlighted-31-view-certificate.png)
 
 
-### Activity logs
+### Activity Log
 
 This tab has analytics of the scan and view activity on this particular record.
 

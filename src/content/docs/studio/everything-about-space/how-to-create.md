@@ -1,9 +1,9 @@
 ---
-title: How to create a Space
+title: How to Create a Space
 ---
 * On the dashboard click **"Create Space"** card.
 
-![New Space](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/dashboard/highlighted-4-dashboard.png)
+![New Space](../../../../assets/studio-images/create-space.webp)
 
 * Complete the details for the Space
 
@@ -11,14 +11,14 @@ The UI for this new Space presents a number of text fields to provide inputs to.
 
 The Space Tags are an optional element which help in quick discovery and management of Spaces which have the same tag. We recommend using tags.
 
-![Create Space](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/create/highlighted-10-create-space-page.png)
+![Create Space](../../../../assets/studio-images/create-space2.webp)
 
 
 * Click on the **"Choose Design"** button to select a template  and then click on **"Add this to space"** 
 
-![Choose Design](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-11-Add-template.png)
+![Choose Design](../../../../assets/studio-images/create-space-3.webp)
 
 
 * After setting up the Space with the required details and selecting the design click on the **"Create Space"** button to create the new Space
 
-![Ready to create](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-12-create-space-action.png )
+![Ready to create](../../../../assets/studio-images/create-space4.webp )

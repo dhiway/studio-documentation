@@ -1,5 +1,5 @@
 ---
-title: How to signup and activate your account
+title: How to Signup and Activate your account
 description: These docs provides user with a walkthrough of MARK Studio
 ---
 :::tip[Get started]
