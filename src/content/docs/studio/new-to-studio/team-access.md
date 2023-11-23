@@ -5,7 +5,7 @@ title: How to give your team access to MARK Studio
 
 * From dropdown select **'Settings'**.
 
-![Settings](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/dashboard/highlighted-5-dropdown.png)
+![Settings](../../../../assets/studio-images/add-new-user1.webp)
 
 
 * Choose **'User Access'** tab.
@@ -14,4 +14,4 @@ title: How to give your team access to MARK Studio
 
 * Click **'Add new user'**.
 
-![Add user](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/team_access/highlighted-6-team-acess.png)
+![Add user](../../../../assets/studio-images/add-new-user2.webp)

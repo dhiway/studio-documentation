@@ -9,7 +9,7 @@ Email to us on support@dhiway.com
 
 * Click the right bottom chat-bot icon
 
-![ChatBot](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/feedback/highlighted-7-feedback.png)
+![ChatBot](../../../../assets/studio-images/feedback-button.webp)
 
 
 * Leave your feedback and press **'Send Feedback'** button

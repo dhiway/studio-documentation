@@ -11,7 +11,7 @@ Revoked      : Number of credentials revoked.
 Verifications: Number of verifications done for credentials.  
 ```
 
-![Dashboard](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/dashboard/highlighted-4-dashboard.png)
+![Dashboard](../../../../assets/studio-images/MARK-Studio.webp)
 
 All your spaces are listed here.
 

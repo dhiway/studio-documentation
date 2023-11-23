@@ -17,7 +17,7 @@ Hover the cursor over the 3 dots.
 
 Click **"Archive Space"**.
 
-![Dashboard](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/about_space/actions/highlighted-15-archive-space.png)
+![Dashboard](../../../../assets/studio-images/archive-space1.webp)
 
 
 Confirm Archive action by clicking on **"Archive"** button to archive the space.

@@ -5,7 +5,7 @@ title: How to setup Organisational Details
 
 * From dropdown select **'Settings'**.
 
-![Settings](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/dashboard/highlighted-5-dropdown.png)
+![Settings](../../../../assets/studio-images/settings.webp)
 
 
 * Choose **'Organisation Profile'** tab.
@@ -16,7 +16,7 @@ title: How to setup Organisational Details
 
 * Click **'Save Changes'**.
 
-![Settings](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/add_issue_records/add_bulk_and_issue/org-save.png)
+![Settings](../../../../assets/studio-images/organisation-details-save.webp)
 
 :::tip 
 On the Organisational Profile page, you can see the current plan of your account and the option to contact us if any assistance is needed.
