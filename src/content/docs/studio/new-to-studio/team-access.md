@@ -1,8 +1,9 @@
 ---
 title: How to give your team access to MARK Studio 
 ---
-:::tip[Note:]
- It is not possible to associate existing users with a different organization. :::
+ :::tip[Note:]
+It is not possible to associate existing users with a different organization.
+:::
 
 Follow these two steps for the access process:
 
