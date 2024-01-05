@@ -1,5 +1,5 @@
 ---
-title:  MARK Studio Documentation
+title: MARK Studio Documentation
 description: These docs provide the user with a walkthrough of MARK Studio
 ---
 
@@ -13,14 +13,16 @@ MARK Studio is a web application designed to simplify the creation of instantly 
 
 Spaces in MARK Studio allow users to create distinct event spaces where records are added and linked to templates. This provides a structured environment for managing records.
 
-## [#MARK](/studio/add-manage-records/#MARK/)
+## [#MARK](/studio/add-manage-records/hashmark/)
 
 #MARK represents a unique and persistent digital identifier on the internet, which can resolve to a verifiable credential. An entity can check this digitally verifiable credential for its data consistency based on the signatures and hashes. These hash and signatures get anchored into the blockchain, called CORD.
 
 ## [Schema Browser](/schema-browser/overview/)
-The Schema Browser gives users the ability to create, customise and manage schemas based on their usecase. Schema browser also empowers users by giving them access to templates designed by Dhiway and giving ability to create and attach templates to the schema.  
+
+The Schema Browser gives users the ability to create, customise and manage schemas based on their usecase. Schema browser also empowers users by giving them access to templates designed by Dhiway and giving ability to create and attach templates to the schema.
 
 ## [Designer](/designer/overview/)
+
 The Designer feature empowers users to create their own customizable templates. These templates can be seamlessly linked to a space, providing a tailored experience for record management.
 
 ## [Records](/studio/add-manage-records/add-single-record/)
