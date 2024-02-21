@@ -14,6 +14,6 @@ Enter the email address you used to create the account with and click **"Login"*
 
 You will receive login access details to your registered email address.
 
-Click "Login to MARKStudio" button or enter the OTP code to access MARKStudio dashboard screen.
+Click "Login to MARK Studio" button or enter the OTP code to access MARK Studio dashboard screen.
 
 ![Login email](https://markstudio.s3.ap-south-1.amazonaws.com/assets/documentation/on_boarding/login/2-new.png)
