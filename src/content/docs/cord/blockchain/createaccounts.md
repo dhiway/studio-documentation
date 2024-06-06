@@ -42,13 +42,13 @@ Install the Polkadot extension. It is available for both [Google Chrome](https:
 
 After installing the extension, you should see the orange and white Polkadot extension logo in your browser's menu bar. If you don't, click on the little puzzle icon to pin it. Then click it to open the extension:
 
-![polkadot extension create account](../../../assets/CreateAccounts/add-account.png)
+![polkadot extension create account](../../../../assets/CreateAccounts/add-account.png)
 
 Click the big plus button, or select `Import account from pre-existing seed` from the small plus icon in the top right.
 
-![import account memonic](../../../assets/CreateAccounts/import-account-key.png)
+![import account memonic](../../../../assets/CreateAccounts/import-account-key.png)
 
-![import account setup](../../../assets/CreateAccounts/import-account-setup.png)
+![import account setup](../../../../assets/CreateAccounts/import-account-setup.png)
 
 :::caution
 The wallet password isn't stored anywhere and we can't recover it for you. It is only used to encrypt your account locally on your computer.
@@ -58,7 +58,7 @@ After adding the account to the wallet, it’s a good practice to have it export
 
 .
 
-![customise account](../../../assets/CreateAccounts/account-management.png)
+![customise account](../../../../assets/CreateAccounts/account-management.png)
 
 You are all set! Refresh the [Accounts](https://apps.cord.network/#/accounts) page on the CORD apps UI, and you should see your accounts.
 

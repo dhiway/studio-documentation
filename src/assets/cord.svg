@@ -1,32 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.904" height="339.896" viewBox="0 0 339.904 339.896">
-  <defs>
-    <linearGradient id="linear-gradient" x1="0.067" y1="0.25" x2="0.933" y2="0.75" gradientUnits="objectBoundingBox">
-      <stop offset="0.25" stop-color="#bf6517"/>
-      <stop offset="0.258" stop-color="#be6417"/>
-      <stop offset="0.51" stop-color="#a9561b"/>
-      <stop offset="0.759" stop-color="#9d4d1e"/>
-      <stop offset="1" stop-color="#994b1f"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="0.232" y1="0.014" x2="0.651" y2="1.018" gradientUnits="objectBoundingBox">
-      <stop offset="0" stop-color="#fa0"/>
-      <stop offset="0.418" stop-color="#fca700"/>
-      <stop offset="0.669" stop-color="#f4a000"/>
-      <stop offset="0.876" stop-color="#e59400"/>
-      <stop offset="1" stop-color="#d98a00"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient-3" x1="0.768" y1="0.986" x2="0.349" y2="-0.018" xlink:href="#linear-gradient-2"/>
-    <linearGradient id="linear-gradient-4" x1="0.986" y1="0.232" x2="-0.018" y2="0.651" xlink:href="#linear-gradient-2"/>
-    <linearGradient id="linear-gradient-5" x1="0.014" y1="0.768" x2="1.018" y2="0.349" xlink:href="#linear-gradient-2"/>
-  </defs>
-  <g id="Group_22835" data-name="Group 22835" transform="translate(-53.804 -57.501)">
-    <path id="Path_58051" data-name="Path 58051" d="M393.708,227.447A169.952,169.952,0,1,1,68.463,158.364a167.937,167.937,0,0,1,21.348-35.54A169.971,169.971,0,0,1,393.7,227.45Z" transform="translate(0 0)" fill="url(#linear-gradient)"/>
-    <path id="Path_58052" data-name="Path 58052" d="M256.556,86.95,168.5,174.986a31.844,31.844,0,0,1-45.1,0l-24.275-24.34a50.217,50.217,0,0,0,46.826-10.106l76.4-76.4a168.82,168.82,0,0,1,34.212,22.807Z" transform="translate(77.742 11.439)" fill="#fa0"/>
-    <path id="Path_58053" data-name="Path 58053" d="M153.731,111.579A50.273,50.273,0,0,1,106.888,121.7l-6.372-6.372a20.123,20.123,0,1,1,28.447-28.469l24.768,24.724Z" transform="translate(70.107 40.288)" fill="url(#linear-gradient-2)"/>
-    <path id="Path_58054" data-name="Path 58054" d="M233.126,165.439a50.259,50.259,0,0,0-46.848,10.106L109.9,251.924a168.431,168.431,0,0,1-34.212-22.785L163.747,141.1a31.768,31.768,0,0,1,45.08,0l24.3,24.34Z" transform="translate(37.548 127.39)" fill="#fa0"/>
-    <path id="Path_58055" data-name="Path 58055" d="M116.3,155.491a50.274,50.274,0,0,1,46.842-10.117l6.372,6.372a20.123,20.123,0,1,1-28.447,28.468L116.3,155.491Z" transform="translate(107.385 147.552)" fill="url(#linear-gradient-3)"/>
-    <path id="Path_58056" data-name="Path 58056" d="M244.9,218.825a168.669,168.669,0,0,1-21.383,35.593L141.312,172.19a31.794,31.794,0,0,1,0-45.1l24.318-24.275a50.989,50.989,0,0,0-2,14.041,50.332,50.332,0,0,0,12.126,32.807Z" transform="translate(134.126 77.754)" fill="#fa0"/>
-    <path id="Path_58057" data-name="Path 58057" d="M155.7,157.427a50.274,50.274,0,0,1-10.117-46.842l6.373-6.372a20.123,20.123,0,1,1,28.468,28.447L155.7,157.427Z" transform="translate(154.271 70.107)" fill="url(#linear-gradient-4)"/>
-    <path id="Path_58058" data-name="Path 58058" d="M172.169,186.3a31.607,31.607,0,0,1-9.382,22.551l-24.318,24.275a50.211,50.211,0,0,0-10.128-46.848L59.2,117.117a168.179,168.179,0,0,1,21.38-35.593l82.209,82.228a31.531,31.531,0,0,1,9.381,22.551Z" transform="translate(9.294 41.225)" fill="#fa0"/>
-    <path id="Path_58059" data-name="Path 58059" d="M103.975,119.994a50.272,50.272,0,0,1,10.117,46.842l-6.372,6.372a20.123,20.123,0,1,1-28.469-28.447l24.724-24.768Z" transform="translate(33.575 107.382)" fill="url(#linear-gradient-5)"/>
-  </g>
+<svg width="69" height="68" viewBox="0 0 69 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_125_1182)">
+<path d="M68.0078 34C68.0078 43.3912 64.2049 51.8897 58.0512 58.0434C55.9683 60.1264 53.6115 61.9415 51.0465 63.4294C46.0355 66.3396 40.2151 68 34.0078 68C15.2313 68 0.0078125 52.7824 0.0078125 34C0.0078125 24.6147 3.81072 16.1103 9.9644 9.95659C16.1181 3.80291 24.6226 0 34.0078 0C40.1853 0 45.9819 1.64852 50.981 4.52897C53.5758 6.02276 55.9504 7.84982 58.0512 9.95659C64.2049 16.1103 68.0078 24.6088 68.0078 34Z" fill="url(#paint0_linear_125_1182)"/>
+<path d="M65.7944 21.9069C61.2833 27.2274 55.4807 31.4231 48.8747 34.006C44.072 35.8866 38.8467 36.9221 33.3774 36.9221C32.0086 36.9221 30.6517 36.8567 29.3127 36.7317C28.0272 36.6067 26.7595 36.4282 25.5098 36.1961V31.8159C26.7536 31.5659 27.9736 31.2564 29.1758 30.8994C40.9832 27.3821 50.6363 18.8658 55.689 7.80817C56.5162 8.48662 57.3018 9.20673 58.0576 9.9566C61.4201 13.3191 64.0804 17.3779 65.7944 21.9009V21.9069Z" fill="url(#paint1_linear_125_1182)"/>
+<path d="M48.8744 34.006C44.0717 32.1253 38.8464 31.0898 33.3772 31.0898C32.0083 31.0898 30.6514 31.1553 29.3124 31.2802C29.3124 31.2802 29.3124 31.2802 29.3064 31.2802C28.1697 27.9237 25.0036 25.5015 21.2602 25.5015C16.5646 25.5015 12.7617 29.3044 12.7617 34C12.7617 38.6956 16.5646 42.4985 21.2602 42.4985C24.8548 42.4985 27.9257 40.2608 29.1696 37.1066C29.1696 37.1066 29.1696 37.1066 29.1755 37.1066C40.983 40.6238 50.636 49.1402 55.6887 60.1918C56.516 59.5134 57.3015 58.7933 58.0574 58.0375C61.4199 54.6809 64.0742 50.6221 65.7941 46.0991C61.283 40.7786 55.4804 36.5829 48.8744 34V34.006Z" fill="#FFAA00"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_125_1182" x1="4.56059" y1="16.997" x2="63.461" y2="51.003" gradientUnits="userSpaceOnUse">
+<stop offset="0.24" stop-color="#BD6517"/>
+<stop offset="0.48" stop-color="#AA571B"/>
+<stop offset="0.75" stop-color="#9D4E1E"/>
+<stop offset="1" stop-color="#994B1F"/>
+</linearGradient>
+<linearGradient id="paint1_linear_125_1182" x1="45.6491" y1="36.9221" x2="45.6491" y2="7.80817" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D98A00"/>
+<stop offset="0.08" stop-color="#DF8F00"/>
+<stop offset="0.36" stop-color="#F09E00"/>
+<stop offset="0.66" stop-color="#FBA700"/>
+<stop offset="1" stop-color="#FFAA00"/>
+</linearGradient>
+<clipPath id="clip0_125_1182">
+<rect width="68" height="68" fill="white" transform="translate(0.0078125)"/>
+</clipPath>
+</defs>
 </svg>

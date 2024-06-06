@@ -49,7 +49,7 @@ export default defineConfig({
       ],
       sidebar: [
         {
-          label: "Cord",
+          label: "CORD",
           items: [
             {
               label: "Technology Overview",

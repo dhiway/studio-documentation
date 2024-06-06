@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66.121" height="46.857" viewBox="0 0 66.121 46.857">
+  <defs>
+    <filter id="Path_57999" x="0" y="0" width="66.121" height="46.857" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Path_57999)">
+    <path id="Path_57999-2" data-name="Path 57999" d="M29.693,18A8.4,8.4,0,0,0,23.8,20.408H22.135a2.388,2.388,0,0,0-4.148,0H16.321a8.425,8.425,0,1,0,2.535,6.02h2.408A8.428,8.428,0,1,0,29.693,18ZM10.428,32.448a6.02,6.02,0,1,1,6.02-6.02A6.027,6.027,0,0,1,10.428,32.448Zm19.265,0a6.02,6.02,0,1,1,6.02-6.02A6.027,6.027,0,0,1,29.693,32.448Z" transform="translate(13 -6)" fill="#40172f"/>
+  </g>
+</svg>
