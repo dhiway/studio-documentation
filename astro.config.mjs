@@ -8,7 +8,7 @@ export default defineConfig({
     starlight({
       favicon: "/favicon.svg",
       logo: {
-        alt: `MARK Studio Docs`,
+        alt: `Dhiway Docs`,
         replacesTitle: true,
         light: "./src/assets/logo.svg",
         dark: "./src/assets/logo-dark.svg",
@@ -50,6 +50,7 @@ export default defineConfig({
       sidebar: [
         {
           label: "CORD",
+          badge: { text: "Hidden-badge", variant: "caution" },
           items: [
             {
               label: "Technology Overview",
@@ -60,7 +61,10 @@ export default defineConfig({
               label: "CORD BlockChain",
               items: [
                 // Each item here is one entry in the navigation menu.
-                { label: "CORD overview", link: "/cord/blockchain/overview/" },
+                {
+                  label: "CORD overview",
+                  link: "/cord/blockchain/overview/",
+                },
                 { label: "Build on CORD", link: "/cord/blockchain/build" },
                 { label: "Demo scripts", link: "/cord/blockchain/demo" },
                 {
@@ -103,12 +107,14 @@ export default defineConfig({
         },
         {
           label: "MARK Studio",
+          badge: { text: "Hidden-badge", variant: "caution" },
           collapsed: true,
           items: [
             // Each item here is one entry in the navigation menu.
             { label: "MARK Studio Overview", link: "/studio/overview/" },
             {
               label: "New to MARK Studio",
+              collapsed: true,
               items: [
                 {
                   label: "Signup and Activate",
@@ -135,6 +141,7 @@ export default defineConfig({
             },
             {
               label: "Everything About Space",
+              collapsed: true,
               items: [
                 {
                   label: "How to Create a Space",
@@ -156,6 +163,7 @@ export default defineConfig({
             },
             {
               label: "Add, Issue & Revoke Records",
+              collapsed: true,
               items: [
                 {
                   label: "What is a #MARK",
@@ -192,11 +200,13 @@ export default defineConfig({
         {
           label: "Schema Browser",
           autogenerate: { directory: "schema-browser" },
+          badge: { text: "Hidden-badge", variant: "caution" },
           collapsed: true,
         },
         {
           label: "Designer",
           autogenerate: { directory: "designer" },
+          badge: { text: "Hidden-badge", variant: "caution" },
           collapsed: true,
         },
       ],
