@@ -10,8 +10,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.11.1",
-    "astro": "^3.2.3",
-    "sharp": "^0.32.5"
+    "@astrojs/starlight": "^0.24.0",
+    "astro": "^4.9.3",
+    "sharp": "^0.33.4",
+    "starlight-typedoc": "^0.12.2",
+    "typedoc": "^0.25.13",
+    "typedoc-plugin-markdown": "4.0.3"
   }
 }

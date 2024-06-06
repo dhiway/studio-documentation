@@ -1,5 +1,6 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
+import starlightTypeDoc, { typeDocSidebarGroup } from "starlight-typedoc";
 
 // https://astro.build/config
 export default defineConfig({
@@ -17,7 +18,89 @@ export default defineConfig({
       editLink: {
         baseUrl: "https://github.com/dhiway/studio-documentation/tree/master/",
       },
+      plugins: [
+        // Generate the documentation.
+        starlightTypeDoc({
+          pagination: true,
+          entryPoints: [
+            "./cord.js/packages/types/src/index.ts",
+            "./cord.js/packages/utils/src/index.ts",
+            "./cord.js/packages/config/src/index.ts",
+            "./cord.js/packages/network/src/index.ts",
+            "./cord.js/packages/did/src/index.ts",
+            "./cord.js/packages/statement/src/index.ts",
+            "./cord.js/packages/identifier/src/index.ts",
+            "./cord.js/packages/chain-space/src/index.ts",
+            "./cord.js/packages/sdk/src/index.ts",
+            "./cord.js/packages/schema/src/index.ts",
+            "./cord.js/packages/network-score/src/index.ts",
+          ],
+          typeDoc: {
+            skipErrorChecking: true,
+          },
+          // watch: false,
+          sidebar: {
+            label: "CORD.Js Sdk Methods",
+            collapsed: true,
+          },
+          output: "cordjs/cordjs-typedoc",
+          tsconfig: "./cord.js/tsconfig.docs.json",
+        }),
+      ],
       sidebar: [
+        {
+          label: "Cord",
+          items: [
+            {
+              label: "Technology Overview",
+              autogenerate: { directory: "cord/techOverview" },
+              collapsed: true,
+            },
+            {
+              label: "CORD BlockChain",
+              items: [
+                // Each item here is one entry in the navigation menu.
+                { label: "CORD overview", link: "/cord/blockchain/overview/" },
+                { label: "Build on CORD", link: "/cord/blockchain/build" },
+                { label: "Demo scripts", link: "/cord/blockchain/demo" },
+                {
+                  label: "Create Accounts",
+                  link: "/cord/blockchain/createaccounts",
+                },
+                {
+                  label: "Setup a validator node",
+                  link: "/cord/blockchain/validator",
+                },
+                {
+                  label: "Setup a boot node",
+                  link: "/cord/blockchain/bootnode",
+                },
+                {
+                  label: "Setup a full node",
+                  link: "/cord/blockchain/fullnode",
+                },
+                {
+                  label: "Setup an archive node",
+                  link: "/cord/blockchain/archivenode",
+                },
+                {
+                  label: "Frequently asked questions",
+                  link: "/cord/blockchain/faq",
+                },
+              ],
+              collapsed: true,
+            },
+            {
+              label: "CORD.Js",
+              items: [
+                { label: "Overview", link: "/cord/cordjs/overview" },
+                { label: "Integrate CORD", link: "/cord/cordjs/integratecord" },
+                typeDocSidebarGroup,
+              ],
+              collapsed: true,
+            },
+          ],
+        },
         {
           label: "MARK Studio",
           collapsed: true,
@@ -114,6 +197,7 @@ export default defineConfig({
         {
           label: "Designer",
           autogenerate: { directory: "designer" },
+          collapsed: true,
         },
       ],
       lastUpdated: true,
