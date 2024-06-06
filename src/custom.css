@@ -124,3 +124,8 @@ html[data-theme="light"]:not([data-has-sidebar]) {
 .group-label:has(.sl-badge.caution) .sl-badge {
   display: none;
 }
+
+summary:has(.group-label):has(.sl-badge.caution) .caret {
+  --sl-icon-size: 1.5rem !important
+;
+}
