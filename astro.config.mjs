@@ -50,6 +50,7 @@ export default defineConfig({
       sidebar: [
         {
           label: "CORD",
+          collapsed: true,
           badge: { text: "Hidden-badge", variant: "caution" },
           items: [
             {
