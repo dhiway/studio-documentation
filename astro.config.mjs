@@ -10,8 +10,8 @@ export default defineConfig({
       logo: {
         alt: `Dhiway Docs`,
         replacesTitle: true,
-        light: "./src/assets/logo.svg",
-        dark: "./src/assets/logo-dark.svg",
+        light: "./src/assets/logo-light.png",
+        dark: "./src/assets/logo-dark.png",
       },
       customCss: ["./src/custom.css"],
       title: "MARK Studio Docs",
