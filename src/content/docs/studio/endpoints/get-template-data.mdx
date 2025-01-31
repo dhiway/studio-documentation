@@ -1,0 +1,47 @@
+---
+title: Get template data
+---
+import CodeTabs from "../../../../components/CodeTabs.astro";
+
+export const users = [
+  { attribute: "schemaId", description: "Id of the schema were the space needs to be created" },
+  { attribute: "active", description: "Boolean value if active or not" },
+  { attribute: "publish", description: "Boolean value if publish or not" },
+  { attribute: "send_email", description: "Boolean value to send email or not" },
+  { attribute: "issuer_message", description: "Message you want to send on mail" },
+  { attribute: "need_cc", description: "Boolean value to need_cc email or not" },
+  { attribute: "need_admin_cc", description: "Boolean value to need_admin_cc email or not" },
+  { attribute: "ccEmail", description: "CCemail id" },
+  { attribute: "fields", description: "add the filelds and valus as json" },
+];
+
+### Use Case
+
+The get template data api is used to get the template data using the template id.
+
+### Request Attributes
+
+API Content Type: JSON
+
+### POST v1/metrics/template-details/\{templateid\}
+
+This API request is used to fetch details of a specific template from the system. The template is identified by a unique ID, and the request provides information about its structure, usage, and metadata.
+
+<CodeTabs 
+  curl={`curl -X GET https://api.studio.dhiway.com/api/v1/metrics/template-details/t76ae0f14-884a-4ad4-9938-1b2954ab8a43 \
+-H "Authorization: Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4" \
+-H "X-UserId: uf31fdb20-d229-417d-a899-b574150a6e93" \
+-H "Content-Type: application/json" \
+-H "credentials: include"`} 
+
+  json={`{
+  url: "https://api.studio.dhiway.com/api/v1//metrics/template-details/t76ae0f14-884a-4ad4-9938-1b2954ab8a43",
+  method: "GET",
+  headers: {
+    Content-Type: 'application/json',
+    Authorization: 'Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4',
+    X-UserId: 'uf31fdb20-d229-417d-a899-b574150a6e93',
+    credentials: 'include',
+  },
+}`}
+/>

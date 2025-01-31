@@ -1,0 +1,62 @@
+---
+title: Revoke record
+---
+import CodeTabs from "../../../../components/CodeTabs.astro";
+
+export const users = [
+  { attribute: "reason", description: "revoke message" },
+];
+
+### Use Case
+
+This API request is used to revoke a specific record from the system
+
+### Request Attributes
+
+API Content Type: JSON
+
+<table>
+  <thead>
+    <tr>
+      <th>ATTRIBUTE</th>
+      <th>DESCRIPTION</th>
+    </tr>
+  </thead>
+  <tbody>
+    {users.map(user => (
+      <tr>
+        <td>{user.attribute}</td>
+        <td>{user.description}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+### POST v1/\{orgid\}/\{spaceid\}/records/\{recordid\}/revoke
+
+This POST request creates a new space in the system with metadata like name, description, schemaId, status, tags, and details. It requires an Authorization Bearer token and a User ID for authentication
+
+<CodeTabs 
+  curl={`curl -X POST https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records/0f09bf3e-ac29-4099-a90e-741eb3d9be99/revoke 
+     -H "Authorization: Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4" 
+     -H "X-UserId: uf31fdb20-d229-417d-a899-b574150a6e93" 
+     -H "Content-Type: application/json" 
+     -H "credentials: include" 
+     -d '{
+  "reason": "revoke message"
+}'`} 
+
+  json={`{
+    url: "https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records/0f09bf3e-ac29-4099-a90e-741eb3d9be99/revoke",
+  method: "POST",
+  headers: {
+    Content-Type: 'application/json',
+    Authorization: 'Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4',
+    X-UserId: 'uf31fdb20-d229-417d-a899-b574150a6e93',
+    credentials: 'include',
+  },
+   body: {
+  "reason": "revoke message"
+},
+    }`}
+/>

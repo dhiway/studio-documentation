@@ -1,0 +1,52 @@
+---
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+const { curl, json } = Astro.props;
+import { Code } from '@astrojs/starlight/components';
+---
+
+
+<style>
+
+  .api-block {
+    padding: 16px;
+    white-space: pre-wrap;
+    overflow-x: auto;
+    background:rgb(0, 0, 0);
+     color: #d4d4d4;
+  }
+  .copy-btn {
+    position: absolute;
+    right: 16px;
+    top: 8px;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .copy-btn:hover {
+    color: orange;
+  }
+  .divcode-content {
+    position: relative;
+  }
+</style>
+
+<Tabs>
+  <TabItem label="Curl">  <Code code={curl} type="js"/></TabItem>
+  <TabItem label="Json">   <Code code={json} type="js"/></TabItem>
+</Tabs>
+
+<script client:load>
+
+  function copyToClipboard() {
+      const activeTab = document.querySelector('.tab.active').innerText.toLowerCase();
+      const text = document.getElementById(`${activeTab}-block`).innerText;
+      
+      navigator.clipboard.writeText(text).then(() => {
+          alert('Copied to clipboard!');
+      }).catch(err => {
+          console.error('Failed to copy:', err);
+      });
+  }
+</script>

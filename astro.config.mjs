@@ -196,6 +196,32 @@ export default defineConfig({
                 },
               ],
             },
+            {
+              label: "Endpoints",
+              collapsed: true,
+              items: [
+                {
+                  label: "Create space",
+                  link: "/studio/endpoints/create-space",
+                },
+                {
+                  label: "Create record & issue",
+                  link: "/studio/endpoints/create-record-and-issue",
+                },
+                {
+                  label: "Bulk upload issue",
+                  link: "/studio/endpoints/bulk-record-issue",
+                },
+                {
+                  label: "Revoke record",
+                  link: "/studio/endpoints/revoke-record",
+                },
+                {
+                  label: "Get template data",
+                  link: "/studio/endpoints/get-template-data",
+                },
+              ],
+            },
           ],
         },
         {

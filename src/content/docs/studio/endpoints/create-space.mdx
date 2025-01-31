@@ -1,0 +1,82 @@
+---
+title: Create space api
+---
+import CodeTabs from "../../../../components/CodeTabs.astro";
+
+export const users = [
+  { attribute: "name", description: "Space Name" },
+  { attribute: "description", description: "Space Description" },
+  { attribute: "schemaId", description: "Id of the schema were the space needs to be created" },
+  { attribute: "status", description: "Status" },
+  { attribute: "tags", description: "Tags which needs to be added to the space" },
+  { attribute: "template", description: "Template at which the schema should be created" },
+  { attribute: "details", description: "WebURL & badgeUrl as string if required" },
+  { attribute: "version", description: "Version at which the space is created" },
+  { attribute: "show_detail_space", description: "Boolean value whether to show detail space or not" },
+  { attribute: "show_detail_webUrl", description: "Boolean value whether to show detail weburl or not" },
+];
+
+### Use Case
+
+The Create space API  can be use to create space through the api endpoint.
+
+### Request Attributes
+
+API Content Type: JSON
+
+<table>
+  <thead>
+    <tr>
+      <th>ATTRIBUTE</th>
+      <th>DESCRIPTION</th>
+    </tr>
+  </thead>
+  <tbody>
+    {users.map(user => (
+      <tr>
+        <td>{user.attribute}</td>
+        <td>{user.description}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+### POST v1/\{orgid\}/spaces
+
+This POST request creates a new space in the system with metadata like name, description, schemaId, status, tags, and details. It requires an Authorization Bearer token and a User ID for authentication
+
+<CodeTabs 
+  curl={`curl -X POST https://api.demo.dhiway.com/api/v1/00ce7d2a-3555-4e35-b27c-b43583429b97/spaces 
+-H "Authorization: Bearer e0b6549f65df6c3db49b037f1488ca9cbb35fe4d9238cebdd03dbebf5e202fd" 
+-H "X-UserId: u37ff7d90-9da3-48aa-8698-138100e0ac5a" 
+-H "Content-Type: application/json" 
+-H "credentials: include" 
+-d '{
+  "name": "SpaceName",
+  "description": "Registry description",
+  "schemaId": "c983e0b9-91a3-4b10-8163-e420dd087c93",
+  "status": "Incomplete",
+  "tags": ["research", "complete"],
+  "template": "tc1a3f06a-f579-4b16-8c5b-339acd076ac6",
+  "details": { "webURL": "https://demo.com", "badgeUrl": "https://demo.com" },
+  "version": 2,
+  "show_detail_space": true,
+  "show_detail_webUrl": true
+}'`} 
+
+  json={`{
+  "name": "SpaceName",
+  "description": "Registry description",
+  "schemaId": "c983e0b9-91a3-4b10-8163-e420dd087c93",
+  "status": "Incomplete",
+  "tags": ["research", "complete"],
+  "template": "tc1a3f06a-f579-4b16-8c5b-339acd076ac6",
+  "details": {
+    "webURL": "https://demo.com",
+    "badgeUrl": "https://demo.com"
+  },
+  "version": 2,
+  "show_detail_space": true,
+  "show_detail_webUrl": true
+}`}
+/>

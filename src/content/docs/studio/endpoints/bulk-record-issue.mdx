@@ -1,0 +1,95 @@
+---
+title: Bulk upload issue
+---
+import CodeTabs from "../../../../components/CodeTabs.astro";
+
+export const users = [
+  { attribute: "recordArray", description: "Add record in array and send in the request" },
+  { attribute: "publish", description: "Boolean value if publish or not" },
+  { attribute: "schemaId", description: "Id of the schema were the space needs to be created" },
+  { attribute: "send_email", description: "Boolean value to send email or not" },
+  { attribute: "issuer_message", description: "Message you want to send on mail" },
+  { attribute: "need_cc", description: "Boolean value to need_cc email or not" },
+  { attribute: "need_admin_cc", description: "Boolean value to need_admin_cc email or not" },
+  { attribute: "ccEmail", description: "CCemail id" },
+];
+
+### Use Case
+
+The Bulk upload issue api can be use to bulk upload and issue records through the api endpoint.
+
+### Request Attributes
+
+API Content Type: JSON
+
+<table>
+  <thead>
+    <tr>
+      <th>ATTRIBUTE</th>
+      <th>DESCRIPTION</th>
+    </tr>
+  </thead>
+  <tbody>
+    {users.map(user => (
+      <tr>
+        <td>{user.attribute}</td>
+        <td>{user.description}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+### POST v1/\{orgid\}/\{spaceid\}/records/upload-csv
+
+POST request that sends user data along with additional configuration options, such as email notifications and CC options
+
+<CodeTabs 
+  curl={`curl -X POST https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records/upload-csv 
+-H "Authorization: Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4" 
+-H "X-UserId: uf31fdb20-d229-417d-a899-b574150a6e93" 
+-H "Content-Type: application/json" 
+-H "credentials: include" 
+-d '{
+  "recordArray": [
+    {
+      "name": "ashok kumar",
+      "email": "ashok@gmail.com",
+      "naaas": "asdasd"
+    }
+  ],
+  "publish": true,
+  "schemaId": "411117f5-02e2-4d7f-8e77-3968f483cece",
+  "send_email": true,
+  "issuer_message": "Message You need to Send",
+  "need_cc": true,
+  "need_admin_cc": true,
+  "ccEmail": "email@example.com"
+}'`} 
+
+  json={`{
+  url: "https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records/upload-csv",
+  method: "POST",
+  headers: {
+    Content-Type: 'application/json',
+    Authorization: 'Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4',
+    X-UserId: 'uf31fdb20-d229-417d-a899-b574150a6e93',
+    credentials: 'include',
+  },
+   body: {
+  "recordArray": [
+    {
+      "name": "ashok kumar",
+      "email": "ashok@gmail.com",
+      "naaas": "asdasd"
+    }
+  ],
+  "publish": true,
+  "schemaId": "411117f5-02e2-4d7f-8e77-3968f483cece",
+  "send_email": true,
+  "issuer_message": "Message You need to Send",
+  "need_cc": true,
+  "need_admin_cc": true,
+  "ccEmail": "email@example.com"
+},
+}`}
+/>

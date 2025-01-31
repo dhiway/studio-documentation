@@ -1,0 +1,89 @@
+---
+title: Create record and issue api
+---
+import CodeTabs from "../../../../components/CodeTabs.astro";
+
+export const users = [
+  { attribute: "schemaId", description: "Id of the schema were the space needs to be created" },
+  { attribute: "active", description: "Boolean value if active or not" },
+  { attribute: "publish", description: "Boolean value if publish or not" },
+  { attribute: "send_email", description: "Boolean value to send email or not" },
+  { attribute: "issuer_message", description: "Message you want to send on mail" },
+  { attribute: "need_cc", description: "Boolean value to need_cc email or not" },
+  { attribute: "need_admin_cc", description: "Boolean value to need_admin_cc email or not" },
+  { attribute: "ccEmail", description: "CCemail id" },
+  { attribute: "fields", description: "add the filelds and valus as json" },
+];
+
+### Use Case
+
+The Create record and issue api can be use to create record and issue records through the api endpoint.
+
+### Request Attributes
+
+API Content Type: JSON
+
+<table>
+  <thead>
+    <tr>
+      <th>ATTRIBUTE</th>
+      <th>DESCRIPTION</th>
+    </tr>
+  </thead>
+  <tbody>
+    {users.map(user => (
+      <tr>
+        <td>{user.attribute}</td>
+        <td>{user.description}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+### POST v1/\{orgid\}/\{spaceid\}/records
+
+This POST request creates a new space in the system with metadata like name, description, schemaId, status, tags, and details. It requires an Authorization Bearer token and a User ID for authentication
+
+<CodeTabs 
+  curl={`curl -X POST https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records 
+  -H "Authorization: Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4" 
+  -H "X-UserId: uf31fdb20-d229-417d-a899-b574150a6e93" 
+  -H "Content-Type: application/json" 
+  -H "credentials: include" 
+  -d '{
+  "schemaId": "411117f5-02e2-4d7f-8e77-3968f483cece",
+  "active": true,
+  "publish": true,
+  "send_email": true,
+  "issuer_message": "Message You need to Send",
+  "need_cc": true,
+  "need_admin_cc": true,
+  "ccEmail": "email@example.com",
+  "name": "ashok kumar",
+  "email": "ashok@gmail.com",
+}'`} 
+
+  json={`{
+    url: "https://api.studio.dhiway.com/api/v1/o3331b4bc-932f-413e-b573-e0d335933051/f22bc5e6a-f0b8-4f48-99dd-c76c9454cad8/records",
+  method: "POST",
+  headers: {
+    Content-Type: 'application/json',
+    Authorization: 'Bearer 69bc2a8db53d9d2c07d53ef67f6038996e37209ec5693736433bd0cf299d5fc4',
+    X-UserId: 'uf31fdb20-d229-417d-a899-b574150a6e93',
+    credentials: 'include',
+  },
+   body: {
+  "schemaId": "411117f5-02e2-4d7f-8e77-3968f483cece",
+  "active": true,
+  "publish": true,
+  "send_email": true,
+  "issuer_message": "Message You need to Send",
+  "need_cc": true,
+  "need_admin_cc": true,
+  "ccEmail": "email@example.com",
+  "name": "ashok kumar",
+  "email": "ashok@gmail.com",
+  "naaas": "asdasd"
+},
+    }`}
+/>
