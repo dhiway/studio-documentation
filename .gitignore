@@ -22,3 +22,5 @@ pnpm-debug.log*
 
 # doc generation
 cord.js
+/src/content/docs/cord/sdk/cordjs-typedoc
+
