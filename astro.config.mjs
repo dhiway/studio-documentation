@@ -43,7 +43,7 @@ export default defineConfig({
             label: "CORD.Js Sdk Methods",
             collapsed: true,
           },
-          output: "cordjs/cordjs-typedoc",
+          output: "cord/sdk/cordjs-typedoc",
           tsconfig: "./cord.js/tsconfig.docs.json",
         }),
       ],
@@ -98,8 +98,8 @@ export default defineConfig({
             {
               label: "CORD.Js",
               items: [
-                { label: "Overview", link: "/cord/cordjs/overview" },
-                { label: "Integrate CORD", link: "/cord/cordjs/integratecord" },
+                { label: "Overview", link: "/cord/sdk/overview" },
+                { label: "Integrate CORD", link: "/cord/sdk/integratecord" },
                 typeDocSidebarGroup,
               ],
               collapsed: true,
