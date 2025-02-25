@@ -21,6 +21,7 @@ pnpm-debug.log*
 .DS_Store
 
 # doc generation
+src/content/docs/cord/sdk/cordjs-typedoc
 cord.js
 src/content/docs/cord/sdk/cordjs-typedoc/
 src/content/docs/cord/api/
