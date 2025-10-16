@@ -213,6 +213,7 @@ export default defineConfig({
         {
           label: "Universal Benefits Architecture - UBA",
           autogenerate: { directory: "uba" },
+          badge: { text: "Hidden-badge", variant: "caution" },
           collapsed: true,
         },
       ],
