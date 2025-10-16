@@ -115,6 +115,11 @@ export default defineConfig({
           label: "Designer",
           autogenerate: { directory: "designer" },
         },
+        {
+          label: "Universal Benefits Architecture - UBA",
+          autogenerate: { directory: "uba" },
+          collapsed: true,
+        },
       ],
       lastUpdated: true,
     }),
