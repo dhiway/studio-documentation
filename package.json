@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.36.1",
-    "astro": "^5.14.5",
+    "astro": "^5.15.6",
     "sharp": "^0.33.4",
     "starlight-typedoc": "^0.12.2",
     "typedoc": "^0.25.13",
